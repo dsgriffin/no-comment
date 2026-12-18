@@ -26,6 +26,8 @@ You're also able to change the way the comments are hidden; by default they are 
 
 http://chrome.google.com/webstore/detail/nocomment/bcaffknecaohmingfdfimlbllnebpepe
 
+<img width="1627" height="894" alt="Screenshot 2026-12-18 at 15 17 03" src="https://github.com/user-attachments/assets/23308a65-acd3-4c62-b8ae-868a55ed0dce" />
+
 Please feel free to rate & leave constructive feedback!
 
 ## Build/Test
