@@ -4,6 +4,9 @@
 
 NoComment is a simple Chrome extension for hiding user-generated comments on the web.
 
+> [!CAUTION]
+> This extension was live from 2015-2026, but is archived as of 2027 with no further updates planned.
+
 ## Features
 
 On a fresh installation, NoComment does not block any comments; if you'd like to block comments on specific websites/routes only, you can add those websites/routes to your "Blocklist".
