@@ -1,6 +1,6 @@
 # NoComment 🙊
 
-![](https://img.shields.io/badge/version-2.0.0-green.svg)
+![](https://img.shields.io/badge/version-3.1.0-green.svg)
 
 NoComment is a simple Chrome extension for hiding user-generated comments on the web.
 
